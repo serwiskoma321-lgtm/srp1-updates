@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-11-27T12:20:04.503687+00:00",
+  "generatedAt": "2026-11-30T09:00:13Z",
   "packages": [
     {
       "id": "srp1-sterownik-2.6.13-service-calibration",
@@ -1798,81 +1798,6 @@
       }
     },
     {
-      "id": "srp1-sterownik-2.3.22-auto-publish",
-      "target": "sterownik",
-      "version": "2.3.22",
-      "publishedAt": "2026-07-31",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.3.22/ster.kfw",
-      "size": 1435535,
-      "sha256": "8f880505c0763e5a5731d36f366bafbd4f4e25e0b4bae48d7d9ea644dcf77637",
-      "notes": "Obsługa zakresów i wykluczeń numerów seryjnych oraz zakresów dat produkcji w podpisanej polityce VIN.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.3.21-auto-publish",
-      "target": "sterownik",
-      "version": "2.3.21",
-      "publishedAt": "2026-07-29",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.3.21/ster.kfw",
-      "size": 1434639,
-      "sha256": "6d399979abf175c0c2981673ca269c049e277ac880fc04aa427b4ef673d7a86d",
-      "notes": "Wznawianie przerwanego zapisu OTA na SD i jawne katalogi przy kasowaniu firmware.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.3.20-auto-publish",
-      "target": "sterownik",
-      "version": "2.3.20",
-      "publishedAt": "2026-07-29",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.3.20/ster.kfw",
-      "size": 1434223,
-      "sha256": "2a1f90ba59efa5299af24c27fae54b27342b59e4f05c211428d6e2fac6bf5030",
-      "notes": "Naprawia koncowa weryfikacje aktualizacji konsolki: wersja KFW pozostaje podpisana i sprawdzana przez sterownik, bez blednego porownania z hashem Arduino w deskryptorze obrazu.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
       "id": "srp1-konsolka-2.2.4",
       "target": "konsolka",
       "version": "2.2.4",
@@ -1925,31 +1850,6 @@
         "mac": [
           "30:30:F9:03:97:94"
         ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.3.19-auto-publish",
-      "target": "sterownik",
-      "version": "2.3.19",
-      "publishedAt": "2026-07-29",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.3.19/ster.kfw",
-      "size": 1434255,
-      "sha256": "75748e99e9081e438cd7aa0d9bd07909672ce7bce44407438689f3e6a144b816",
-      "notes": "Dodaje bezpieczna aktualizacje konsolki przez sterownik po UART: KFW2, CRC32, zapis do nieaktywnego slotu, postep i restart.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
       }
     },
     {
@@ -2150,6 +2050,38 @@
     }
   ],
   "audit": [
+    {
+      "action": "delete-packages",
+      "packageIds": [
+        "srp1-sterownik-2.3.22-auto-publish",
+        "srp1-sterownik-2.3.21-auto-publish",
+        "srp1-sterownik-2.3.20-auto-publish",
+        "srp1-sterownik-2.3.19-auto-publish"
+      ],
+      "versions": [
+        "2.3.22",
+        "2.3.21",
+        "2.3.20",
+        "2.3.19"
+      ],
+      "targets": [
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik"
+      ],
+      "requestId": "app-1796029195140436-37e46bbb-batch-4",
+      "actor": "serwiskoma321-lgtm",
+      "note": "",
+      "timestamp": "2026-11-30T09:00:13Z",
+      "deletedFiles": [
+        "firmware/sterownik/2.3.22/ster.kfw",
+        "firmware/sterownik/2.3.21/ster.kfw",
+        "firmware/sterownik/2.3.20/ster.kfw",
+        "firmware/sterownik/2.3.19/ster.kfw"
+      ],
+      "absentPackageIds": []
+    },
     {
       "action": "delete-packages",
       "packageIds": [
