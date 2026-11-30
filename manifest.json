@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-11-30T09:01:11Z",
+  "generatedAt": "2026-11-30T09:02:30Z",
   "packages": [
     {
       "id": "srp1-sterownik-2.6.13-service-calibration",
@@ -604,504 +604,6 @@
       }
     },
     {
-      "id": "srp1-sterownik-2.5.2-migration",
-      "target": "sterownik",
-      "version": "2.5.2",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster_migration.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.2/ster_migration.kfw",
-      "size": 1490894,
-      "sha256": "8f02583a4e9aa226db13a9af6d9ff8d9af3f3e1382e6db0f5917f934af5f1cce",
-      "notes": "Aktualizacja przejściowa: trwały VIN urządzenia SRP1-N i oddzielny profil sprzętowy. Dla sterowników ze starszym programem.",
-      "emergencyUsb": false,
-      "status": "active",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.5.2-identity",
-      "target": "sterownik",
-      "version": "2.5.2",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.2/ster.kfw",
-      "size": 1490944,
-      "sha256": "9420ca1d8d63ba0f6cd7cff49d18c264b0f85088cba5df41cc2992bd1a76d933",
-      "notes": "Obsługa VIN SRP1-N w NVS. Zgodność sprzętu, numery urządzeń i daty produkcji są osobnymi podpisanymi regułami.",
-      "emergencyUsb": false,
-      "status": "active",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 2
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [],
-        "hardware": "esp32s3-n16r8",
-        "boardRevision": "dev",
-        "unitSerials": "*",
-        "productionDates": "*"
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.5.2-usb",
-      "target": "sterownik",
-      "version": "2.5.2",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.2/ster_usb.kfw",
-      "size": 1490903,
-      "sha256": "2c0f3345eb02bd0a9ab4677374a838141f85ef29af902ee3db2a13096ac7762f",
-      "notes": "Serwis USB: program z trwałą obsługą VIN. Zapis nie kasuje przestrzeni tożsamości NVS.",
-      "emergencyUsb": true,
-      "status": "active",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C",
-          "30:30:F9:03:97:94"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.5.1-migration",
-      "target": "sterownik",
-      "version": "2.5.1",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster_migration.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.1/ster_migration.kfw",
-      "size": 1490894,
-      "sha256": "761145b497ac00d82040f0d9211a13d86a655385168520f3113c403680baefe4",
-      "notes": "Aktualizacja przejściowa: trwały VIN urządzenia SRP1-N i oddzielny profil sprzętowy. Dla sterowników ze starszym programem. Wydanie wycofane po teście sprzętowym: stos zadania HTTP za mały dla weryfikacji podpisu VIN. Użyj 2.5.2.",
-      "emergencyUsb": false,
-      "status": "disabled",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.5.1-identity",
-      "target": "sterownik",
-      "version": "2.5.1",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.1/ster.kfw",
-      "size": 1490944,
-      "sha256": "30004d65dfd9d29775ab4dfbf71313e55b3f765b3b548a9f74c2cdec477b82f8",
-      "notes": "Obsługa VIN SRP1-N w NVS. Zgodność sprzętu, numery urządzeń i daty produkcji są osobnymi podpisanymi regułami. Wydanie wycofane po teście sprzętowym: stos zadania HTTP za mały dla weryfikacji podpisu VIN. Użyj 2.5.2.",
-      "emergencyUsb": false,
-      "status": "disabled",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 2
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [],
-        "hardware": "esp32s3-n16r8",
-        "boardRevision": "dev",
-        "unitSerials": "*",
-        "productionDates": "*"
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.5.1-usb",
-      "target": "sterownik",
-      "version": "2.5.1",
-      "publishedAt": "2026-10-22",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.5.1/ster_usb.kfw",
-      "size": 1490885,
-      "sha256": "d54a24b47d8e0f205a4046d2cc83002a3a80638bce327ba6eeb785921db291de",
-      "notes": "Serwis USB: program z trwałą obsługą VIN. Zapis nie kasuje przestrzeni tożsamości NVS. Wydanie wycofane po teście sprzętowym: stos zadania HTTP za mały dla weryfikacji podpisu VIN. Użyj 2.5.2.",
-      "emergencyUsb": true,
-      "status": "disabled",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.56-emergency-usb-fc84",
-      "target": "sterownik",
-      "version": "2.4.56",
-      "publishedAt": "2026-08-14",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.56/ster_usb.kfw",
-      "size": 1480464,
-      "sha256": "300b662cc00d573656410ef1b3dc3457611bc86cfc788798d9da8307120c1087",
-      "notes": "Awaryjna paczka USB sterownika 2.4.56 dla MAC 84:FC:E6:6A:BE:8C.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.56-registry-stop-identity",
-      "target": "sterownik",
-      "version": "2.4.56",
-      "publishedAt": "2026-08-14",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.56/ster.kfw",
-      "size": 1480447,
-      "sha256": "5a0c87691d7d92d3c123b99c2daffdd3d4ce3fe0342fefa836be4660a2591c42",
-      "notes": "Pewne zakonczenie trybu serwisowego rejestru przez HTTP oraz identyfikacja MAC serwera OTA i rejestru.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.32-emergency-usb",
-      "target": "sterownik",
-      "version": "2.4.32",
-      "publishedAt": "2026-08-12",
-      "fileName": "sterownik_2.4.32_emergency_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.32/sterownik_2.4.32_emergency_usb.kfw",
-      "size": 1478518,
-      "sha256": "240f2b0ede0304e22499a8937904798ca69f20e6f9d7b38ec9e6801ec861bef0",
-      "notes": "Awaryjna paczka USB 2.4.32 dla sterownika MAC 84:FC:E6:6A:BE:8C; poprawiony serwer HTTP rejestru.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.32-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.32",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.32/ster.kfw",
-      "size": 1478527,
-      "sha256": "5796775d1f59876c3f3440a92ea08fa729d1c50c7a00a90a2fa77d1e09933da7",
-      "notes": "Naprawa serwera HTTP rejestru: kontrolowany zapis przez NetworkClient bez blednego availableForWrite; zweryfikowane odpowiedzi indeksu, listy sesji i archiwow.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.30-emergency-usb",
-      "target": "sterownik",
-      "version": "2.4.30",
-      "publishedAt": "2026-08-12",
-      "fileName": "sterownik_2.4.30_emergency_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.30/sterownik_2.4.30_emergency_usb.kfw",
-      "size": 1477200,
-      "sha256": "ee8e43f55d7f5b71b0946f70674541dd9855330834f92d8131c9c4a98073300a",
-      "notes": "Awaryjna paczka USB 2.4.30 dla sterownika MAC 84:FC:E6:6A:BE:8C; naprawa odpowiedzi HTTP rejestru.",
-      "status": "disabled",
-      "supersededBy": "srp1-sterownik-2.4.32-emergency-usb",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.30-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.30",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.30/ster.kfw",
-      "size": 1477183,
-      "sha256": "3f8e010134350b3ea6e8285919a8ad712c83bc547022eab20e4fdd7f311cfcd7",
-      "notes": "Naprawa odpowiedzi HTTP rejestru: naglowek jest wysylany natychmiast; zachowano blokade SD, wznawianie indeksu i dodano log zadania HTTP.",
-      "status": "disabled",
-      "supersededBy": "srp1-sterownik-2.4.32-auto-publish",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.29-emergency-usb",
-      "target": "sterownik",
-      "version": "2.4.29",
-      "publishedAt": "2026-08-12",
-      "fileName": "sterownik_2.4.29_emergency_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.29/sterownik_2.4.29_emergency_usb.kfw",
-      "size": 1477590,
-      "sha256": "a2826cebe57bff8a076507a32f9623ed9686783eac7804c279706fae13313b50",
-      "notes": "Awaryjna paczka USB 2.4.29 dla sterownika MAC 84:FC:E6:6A:BE:8C.",
-      "status": "disabled",
-      "supersededBy": "srp1-sterownik-2.4.30-emergency-usb",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.29-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.29",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.29/ster.kfw",
-      "size": 1477599,
-      "sha256": "ce8e69d560602f00e6f1c5d6870fbdabd9342cb4699adab421ca593410259e10",
-      "notes": "Stabilne pobieranie indeksu i plikow rejestru: wspolna blokada SD, wznawianie indeksu oraz bezpieczne zachowanie trasy Wi-Fi telefonu.",
-      "status": "disabled",
-      "supersededBy": "srp1-sterownik-2.4.30-auto-publish",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.28-emergency-usb",
-      "target": "sterownik",
-      "version": "2.4.28",
-      "publishedAt": "2026-08-12",
-      "fileName": "sterownik_2.4.28_emergency_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.28/sterownik_2.4.28_emergency_usb.kfw",
-      "size": 1477030,
-      "sha256": "b649f3e614128d7de28ed28d88474b6a1972a07c3042826662db619d2a0e60c6",
-      "notes": "Awaryjna paczka USB 2.4.28 dla sterownika MAC 84:FC:E6:6A:BE:8C.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.28-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.28",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.28/ster.kfw",
-      "size": 1477039,
-      "sha256": "0297a4bf2c37dd4bb932a5704a767b5bd8a961c50ed5f2ab6e332ff2f7bb4890",
-      "notes": "Wznawianie pobierania rejestru od ostatniego bajtu; stabilniejsze, nieblokujace wysylanie duzych plikow KREG przez Wi-Fi.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.27-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.27",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.27/ster.kfw",
-      "size": 1476655,
-      "sha256": "5e29f8609427cfc95421bccc452bf5415c97a9a0c3723c5f9a7f7e19cad67cdb",
-      "notes": "Reset licznikow po archiwizacji lub czyszczeniu, responsywna finalizacja rejestru i stabilniejszy transfer Wi-Fi.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.26-auto-rise-finalize",
-      "target": "sterownik",
-      "version": "2.4.26",
-      "publishedAt": "2026-08-12",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.26/ster.kfw",
-      "size": 1475311,
-      "sha256": "b9e92e1744bdf148d4065283f55a16066008957dcbe022a102360dc8dcecd57a",
-      "notes": "Naprawa automatycznej rejestracji z narostem: poprawne domkniecie transferu narostu, ograniczone ponowienia i asynchroniczna finalizacja CSV/KREG bez blokowania cyklu 100 ms oraz BLE.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
       "id": "srp1-konsolka-2.3.6-registry-menu",
       "target": "konsolka",
       "version": "2.3.6",
@@ -1126,31 +628,6 @@
         "mac": [
           "30:30:F9:03:97:94"
         ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.25-registry-archive",
-      "target": "sterownik",
-      "version": "2.4.25",
-      "publishedAt": "2026-08-11",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.25/ster.kfw",
-      "size": 1473903,
-      "sha256": "13f513810cd8969a612843c900f1b655f791e800c5bba365a465cc6b54480428",
-      "notes": "Rozdziela ustawienie automatycznego zapisu od aktywnej sesji, dodaje nazwane archiwa rejestrow na SD oraz ich pobieranie i usuwanie przez Wi-Fi.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
       }
     },
     {
@@ -1181,31 +658,6 @@
       }
     },
     {
-      "id": "srp1-sterownik-2.4.24-kreg2-nrr-rise",
-      "target": "sterownik",
-      "version": "2.4.24",
-      "publishedAt": "2026-08-10",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.24/ster.kfw",
-      "size": 1460639,
-      "sha256": "b166597ef2a3963f7858ed3132b45053f379f39dd178f48f0b299437af773d75",
-      "notes": "Dodaje osobny licznik recznych rejestracji NrR, indeks KREG2 zgodny wstecz oraz blok surowych danych narostu w pliku KREG.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
       "id": "srp1-konsolka-2.3.4-phone-link-led",
       "target": "konsolka",
       "version": "2.3.4",
@@ -1229,165 +681,6 @@
         ],
         "mac": [
           "30:30:F9:03:97:94"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.23-phone-link-led",
-      "target": "sterownik",
-      "version": "2.4.23",
-      "publishedAt": "2026-08-10",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.23/ster.kfw",
-      "size": 1457375,
-      "sha256": "3f6434dccdce68d825043fd522cf738b32c7ce727fc4014ccc4498dfcc26c9ea",
-      "notes": "Naprawia ekran pobierania rejestru po stronie aplikacji oraz przekazuje konsolce stan telefonu: BLE zielony, Wi-Fi ciemnoniebieski; rejestracja ma odrebny status pomaranczowy.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.22-emergency-usb-fc84",
-      "target": "sterownik",
-      "version": "2.4.22",
-      "publishedAt": "2026-08-10",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.22/ster_usb.kfw",
-      "size": 1457221,
-      "sha256": "356552d96b92a11f338d798ae6a100ef4f290c9bdf4e428d5f6ed341869fc192",
-      "notes": "Awaryjne USB dla sterownika 84:FC:E6:6A:BE:8C. Zawiera stabilna obsluge wspolnej pracy BLE i Wi-Fi OTA.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.22-wifi-memory-fix",
-      "target": "sterownik",
-      "version": "2.4.22",
-      "publishedAt": "2026-08-10",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.22/ster.kfw",
-      "size": 1457231,
-      "sha256": "9b421cd28515a78e8e5630e8361de3fa122ed2fb92c011c5bc5c1a64aa7ef7b4",
-      "notes": "Naprawa stabilnosci BLE i Wi-Fi OTA: bufory rejestracji sa zwalniane tylko na czas trybu serwisowego i odtwarzane po jego zakonczeniu. BLE pozostaje aktywne.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.19-emergency-usb-fc84",
-      "target": "sterownik",
-      "version": "2.4.19",
-      "publishedAt": "2026-08-10",
-      "status": "disabled",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.19/ster_usb.kfw",
-      "size": 1458016,
-      "sha256": "fb5a453c9ee35c70ab8d5e1e9894ce1e6a3eca82d47f9b029e3777c080828732",
-      "notes": "Awaryjne USB dla sterownika 84:FC:E6:6A:BE:8C. Stabilizuje przekazanie radia BLE do Wi-Fi OTA i automatyczny powrot BLE po zakonczeniu AP.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
-        ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.19-wifi-ble-handoff",
-      "target": "sterownik",
-      "version": "2.4.19",
-      "publishedAt": "2026-08-10",
-      "status": "disabled",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.19/ster.kfw",
-      "size": 1457999,
-      "sha256": "db957a0e129764aef4dc3fae148b0e96c37b6a3699f0907aee21bb3182f21796",
-      "notes": "Stabilizuje polaczenie z punktem Wi-Fi OTA: po odpowiedzi startowej czasowo zatrzymuje BLE, oddaje radio Wi-Fi i automatycznie przywraca BLE po zakonczeniu AP. Dodaje diagnostyke liczby klientow AP.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.18-emergency-usb-fc84",
-      "target": "sterownik",
-      "version": "2.4.18",
-      "publishedAt": "2026-08-10",
-      "fileName": "ster_usb.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.18/ster_usb.kfw",
-      "size": 1454176,
-      "sha256": "f7c242595c7cae6a7e9aa7dea9645afa732e89b476ea19eb306a3ab352d79351",
-      "notes": "Awaryjne USB dla sterownika 84:FC:E6:6A:BE:8C. Zawiera poprawke startu Wi-Fi OTA i sygnalizacje trybu serwisowego.",
-      "emergencyUsb": true,
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": [
-          "84:FC:E6:6A:BE:8C"
         ]
       }
     },
@@ -1416,31 +709,6 @@
         "mac": [
           "30:30:F9:03:97:94"
         ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.18-wifi-start-service-status",
-      "target": "sterownik",
-      "version": "2.4.18",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.18/ster.kfw",
-      "size": 1454159,
-      "sha256": "1d3e1c7161090f02640c8813fa14f31326f47c2b7a97899cb2b9d717efd2e78d",
-      "notes": "Naprawia potwierdzenie startu Wi-Fi OTA: skraca odpowiedz BLE do danych polaczenia i dodaje status trybu serwisowego dla konsolki.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
       }
     },
     {
@@ -1750,6 +1018,130 @@
     }
   ],
   "audit": [
+    {
+      "action": "delete-packages",
+      "packageIds": [
+        "srp1-sterownik-2.5.2-migration",
+        "srp1-sterownik-2.5.2-identity",
+        "srp1-sterownik-2.5.2-usb",
+        "srp1-sterownik-2.5.1-migration",
+        "srp1-sterownik-2.5.1-identity",
+        "srp1-sterownik-2.5.1-usb",
+        "srp1-sterownik-2.4.56-emergency-usb-fc84",
+        "srp1-sterownik-2.4.56-registry-stop-identity",
+        "srp1-sterownik-2.4.32-emergency-usb",
+        "srp1-sterownik-2.4.32-auto-publish",
+        "srp1-sterownik-2.4.30-emergency-usb",
+        "srp1-sterownik-2.4.30-auto-publish",
+        "srp1-sterownik-2.4.29-emergency-usb",
+        "srp1-sterownik-2.4.29-auto-publish",
+        "srp1-sterownik-2.4.28-emergency-usb",
+        "srp1-sterownik-2.4.28-auto-publish",
+        "srp1-sterownik-2.4.27-auto-publish",
+        "srp1-sterownik-2.4.26-auto-rise-finalize",
+        "srp1-sterownik-2.4.25-registry-archive",
+        "srp1-sterownik-2.4.24-kreg2-nrr-rise",
+        "srp1-sterownik-2.4.23-phone-link-led",
+        "srp1-sterownik-2.4.22-emergency-usb-fc84",
+        "srp1-sterownik-2.4.22-wifi-memory-fix",
+        "srp1-sterownik-2.4.19-emergency-usb-fc84",
+        "srp1-sterownik-2.4.19-wifi-ble-handoff",
+        "srp1-sterownik-2.4.18-emergency-usb-fc84",
+        "srp1-sterownik-2.4.18-wifi-start-service-status"
+      ],
+      "versions": [
+        "2.5.2",
+        "2.5.2",
+        "2.5.2",
+        "2.5.1",
+        "2.5.1",
+        "2.5.1",
+        "2.4.56",
+        "2.4.56",
+        "2.4.32",
+        "2.4.32",
+        "2.4.30",
+        "2.4.30",
+        "2.4.29",
+        "2.4.29",
+        "2.4.28",
+        "2.4.28",
+        "2.4.27",
+        "2.4.26",
+        "2.4.25",
+        "2.4.24",
+        "2.4.23",
+        "2.4.22",
+        "2.4.22",
+        "2.4.19",
+        "2.4.19",
+        "2.4.18",
+        "2.4.18"
+      ],
+      "targets": [
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik"
+      ],
+      "requestId": "app-1796029335803222-2033b29e-batch-27",
+      "actor": "serwiskoma321-lgtm",
+      "note": "",
+      "timestamp": "2026-11-30T09:02:30Z",
+      "deletedFiles": [
+        "firmware/sterownik/2.5.2/ster_migration.kfw",
+        "firmware/sterownik/2.5.2/ster.kfw",
+        "firmware/sterownik/2.5.2/ster_usb.kfw",
+        "firmware/sterownik/2.5.1/ster_migration.kfw",
+        "firmware/sterownik/2.5.1/ster.kfw",
+        "firmware/sterownik/2.5.1/ster_usb.kfw",
+        "firmware/sterownik/2.4.56/ster_usb.kfw",
+        "firmware/sterownik/2.4.56/ster.kfw",
+        "firmware/sterownik/2.4.32/sterownik_2.4.32_emergency_usb.kfw",
+        "firmware/sterownik/2.4.32/ster.kfw",
+        "firmware/sterownik/2.4.30/sterownik_2.4.30_emergency_usb.kfw",
+        "firmware/sterownik/2.4.30/ster.kfw",
+        "firmware/sterownik/2.4.29/sterownik_2.4.29_emergency_usb.kfw",
+        "firmware/sterownik/2.4.29/ster.kfw",
+        "firmware/sterownik/2.4.28/sterownik_2.4.28_emergency_usb.kfw",
+        "firmware/sterownik/2.4.28/ster.kfw",
+        "firmware/sterownik/2.4.27/ster.kfw",
+        "firmware/sterownik/2.4.26/ster.kfw",
+        "firmware/sterownik/2.4.25/ster.kfw",
+        "firmware/sterownik/2.4.24/ster.kfw",
+        "firmware/sterownik/2.4.23/ster.kfw",
+        "firmware/sterownik/2.4.22/ster_usb.kfw",
+        "firmware/sterownik/2.4.22/ster.kfw",
+        "firmware/sterownik/2.4.19/ster_usb.kfw",
+        "firmware/sterownik/2.4.19/ster.kfw",
+        "firmware/sterownik/2.4.18/ster_usb.kfw",
+        "firmware/sterownik/2.4.18/ster.kfw"
+      ],
+      "absentPackageIds": []
+    },
     {
       "action": "delete-packages",
       "packageIds": [
