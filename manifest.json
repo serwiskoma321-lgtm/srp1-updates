@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-11-30T09:00:13Z",
+  "generatedAt": "2026-11-30T09:01:11Z",
   "packages": [
     {
       "id": "srp1-sterownik-2.6.13-service-calibration",
@@ -1471,281 +1471,6 @@
       }
     },
     {
-      "id": "srp1-sterownik-2.4.17-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.17",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.17/ster.kfw",
-      "size": 1453679,
-      "sha256": "1e1d07f159bb4891a518f42ff2dc50c75892764eb12281e9f5b188c535419b37",
-      "notes": "Dodaje stale ustawienia trybu rejestracji EVENT/TREND i interwalu 1/10/60 s, obsluge z konsolki i aplikacji oraz rozszerzone informacje KREG dla procedury pobierania.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.16-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.16",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.16/ster.kfw",
-      "size": 1452207,
-      "sha256": "7d04212f60476ea2cdee0c28071f77f6231e1425436d720bc6aea92ae14ad891",
-      "notes": "KREG TREND 1/10/60 s, bloki maks. 60 s, kanaly DC i recovery trendu.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.15-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.15",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.15/ster.kfw",
-      "size": 1448735,
-      "sha256": "6cc8674e59dd0caaf0fd500299154aa44b61834dc490f64c78e723f32d82edd2",
-      "notes": "Dodaje lekki indeks KREG v2 dla zakonczonych i odzyskanych sesji oraz endpointy pobierania indeksu.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.13-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.13",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.13/ster.kfw",
-      "size": 1430719,
-      "sha256": "42379eedf04a35f6172b4eea5436a33170ca8914202de3998d88dfb14bcd5d66",
-      "notes": "KREG: odzyskiwanie poprawnych blokow .part po resecie oraz jeden wspolny mutex SD dla wszystkich modulow.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.11-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.11",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.11/ster.kfw",
-      "size": 1424735,
-      "sha256": "9ebc1bd289c68b2067998bbbea0ca9b1a3fcff9ce0fe7677af457f1b27493341",
-      "notes": "Blokowy zapis dlugiej rejestracji recznej KREG: dwa bufory po 100 probek, zapis SD na rdzeniu 0, walidacja CRC i atomowa publikacja pliku.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.9-auto-publish",
-      "target": "sterownik",
-      "version": "2.4.9",
-      "publishedAt": "2026-08-07",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.9/ster.kfw",
-      "size": 1418462,
-      "sha256": "ca15056df6d1de626ad186313968a78a43aec4b2694acd1e7acebc6d37c93450",
-      "notes": "Przyrostowa kompilacja: implementacja KregShadowRecorder przeniesiona do osobnego pliku cpp; bez zmiany formatu KREG.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.8-kreg-shadow",
-      "target": "sterownik",
-      "version": "2.4.8",
-      "publishedAt": "2026-08-06",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.8/ster.kfw",
-      "size": 1417998,
-      "sha256": "42f306889974c86b97bd6d9ebd370c29bc58c2206dbb803ad6127cb93432b30e",
-      "notes": "KREG v1 shadow mode: po dotychczasowym zapisie CSV tworzy rownolegly plik KREG z CRC i weryfikacja odczytu. Test sprzetowy: 101 probek zgodnych z CSV, bez utraconych taktow.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.7-kreg-download",
-      "target": "sterownik",
-      "version": "2.4.7",
-      "publishedAt": "2026-08-06",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.7/ster.kfw",
-      "size": 1415278,
-      "sha256": "a1a6392143a95342e06e86e124d573660f4b2159e1e2401681d3592be0b68fed",
-      "notes": "KREG v1: bezpieczne listowanie i pobieranie plikow z katalogu PigRejData oraz diagnostyczne sterowanie serwerem Wi-Fi. Potwierdzony odczyt rzeczywistego pliku parserem desktopowym.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.6-kreg-selftest-fix",
-      "target": "sterownik",
-      "version": "2.4.6",
-      "publishedAt": "2026-08-06",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.6/ster.kfw",
-      "size": 1412062,
-      "sha256": "31a9a53c3bd6fd531768617043801d462fd4788d3d3ed5714dc6ae4f5a3dfb9e",
-      "notes": "KREG v1: poprawka testu naglowka rozszerzonego. Test RAM uzywa rzeczywistego bufora 48 B; test SD z 2.4.5 pozostaje bez zmian i nadal weryfikuje plik 236 B.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.5-kreg-sd-selftest",
-      "target": "sterownik",
-      "version": "2.4.5",
-      "publishedAt": "2026-08-06",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.5/ster.kfw",
-      "size": 1412062,
-      "sha256": "bfa3138b248e1fb12a243fa2a7c12d8394021d56b6fd529cabf64bd145b6fdbe",
-      "notes": "KREG v1: izolowany test zapisu i odczytu jednego bloku na SD. Tworzy 236-bajtowy /PigRejData/KREG_SELFTEST_V1.kreg, weryfikuje naglowki, CRC i trzy probki; aktywny zapis PigRej.csv pozostaje bez zmian.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.4-kreg-format-v1",
-      "target": "sterownik",
-      "version": "2.4.4",
-      "publishedAt": "2026-08-06",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.4/ster.kfw",
-      "size": 1409454,
-      "sha256": "c4be61a045565d1920eaf1823ee58ca312bc4327fa6b39ffa628d9c30bad5468",
-      "notes": "KREG v1: niezalezny koder little-endian, CRC32, rekord EVENT 56 B i test znanego wektora przy starcie. Aktywna rejestracja CSV i cykl 100 ms pozostaja bez zmian.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
-      }
-    },
-    {
       "id": "srp1-konsolka-2.3.1-profile-srp1",
       "target": "konsolka",
       "version": "2.3.1",
@@ -1770,31 +1495,6 @@
         "mac": [
           "30:30:F9:03:97:94"
         ]
-      }
-    },
-    {
-      "id": "srp1-sterownik-2.4.3-profile-srp1",
-      "target": "sterownik",
-      "version": "2.4.3",
-      "publishedAt": "2026-08-05",
-      "fileName": "ster.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.4.3/ster.kfw",
-      "size": 1407550,
-      "sha256": "0991ac3521b0f95bb2c51c6f35125b1ff6f6f7c23248c2b4a96c37e523433477",
-      "notes": "Pierwszy profil produktu SRP-1: modul testowy PCF x4 i katalog testow sa wylaczone compile-time, podstawowy UART pozostaje zgodny, RTC/INA/PZEM/SD/BLE/Wi-Fi bez zmian.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "SRP-1",
-        "target": "sterownik",
-        "vin": [
-          "s3/n16r8/1/2607/1/1/1/1/1//"
-        ],
-        "mac": []
       }
     },
     {
@@ -2050,6 +1750,70 @@
     }
   ],
   "audit": [
+    {
+      "action": "delete-packages",
+      "packageIds": [
+        "srp1-sterownik-2.4.17-auto-publish",
+        "srp1-sterownik-2.4.16-auto-publish",
+        "srp1-sterownik-2.4.15-auto-publish",
+        "srp1-sterownik-2.4.13-auto-publish",
+        "srp1-sterownik-2.4.11-auto-publish",
+        "srp1-sterownik-2.4.9-auto-publish",
+        "srp1-sterownik-2.4.8-kreg-shadow",
+        "srp1-sterownik-2.4.7-kreg-download",
+        "srp1-sterownik-2.4.6-kreg-selftest-fix",
+        "srp1-sterownik-2.4.5-kreg-sd-selftest",
+        "srp1-sterownik-2.4.4-kreg-format-v1",
+        "srp1-sterownik-2.4.3-profile-srp1"
+      ],
+      "versions": [
+        "2.4.17",
+        "2.4.16",
+        "2.4.15",
+        "2.4.13",
+        "2.4.11",
+        "2.4.9",
+        "2.4.8",
+        "2.4.7",
+        "2.4.6",
+        "2.4.5",
+        "2.4.4",
+        "2.4.3"
+      ],
+      "targets": [
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik",
+        "sterownik"
+      ],
+      "requestId": "app-1796029255851831-54d478f2-batch-12",
+      "actor": "serwiskoma321-lgtm",
+      "note": "",
+      "timestamp": "2026-11-30T09:01:11Z",
+      "deletedFiles": [
+        "firmware/sterownik/2.4.17/ster.kfw",
+        "firmware/sterownik/2.4.16/ster.kfw",
+        "firmware/sterownik/2.4.15/ster.kfw",
+        "firmware/sterownik/2.4.13/ster.kfw",
+        "firmware/sterownik/2.4.11/ster.kfw",
+        "firmware/sterownik/2.4.9/ster.kfw",
+        "firmware/sterownik/2.4.8/ster.kfw",
+        "firmware/sterownik/2.4.7/ster.kfw",
+        "firmware/sterownik/2.4.6/ster.kfw",
+        "firmware/sterownik/2.4.5/ster.kfw",
+        "firmware/sterownik/2.4.4/ster.kfw",
+        "firmware/sterownik/2.4.3/ster.kfw"
+      ],
+      "absentPackageIds": []
+    },
     {
       "action": "delete-packages",
       "packageIds": [
