@@ -150,6 +150,7 @@ function Read-RuleArray {
 
 function Normalize-Mac {
   param([string]$Value)
+  if ($Value -cmatch '^SHA256:[0-9A-F]{64}$') { return $Value }
   $hex = ($Value -replace '[^0-9A-Fa-f]', '').ToUpperInvariant()
   if ($hex.Length -ne 12) {
     Stop-Policy "Invalid MAC address: $Value"
@@ -486,7 +487,20 @@ if ($sources.Count -ne 1) {
   Stop-Policy "Expected exactly one source package with id $SourceId"
 }
 $source = $sources[0]
-if ($Mode -eq "update" -and
+$isTsr = $source.compat.product -eq 'TSR-5'
+$hashed = @($macRules | Where-Object { $_ -clike 'SHA256:*' })
+if ($isTsr) {
+  $usb = $source.PSObject.Properties.Name -contains 'emergencyUsb' -and $source.emergencyUsb
+  if ($source.target -ne 'sterownik' -or ($Mode -eq 'emergency') -ne $usb) { Stop-Policy 'Invalid TSR-5 mode or target' }
+  if ($usb) {
+    if ($hashed.Count -ne $macRules.Count) { Stop-Policy 'TSR-5 recovery requires MAC digests' }
+  } else {
+    if ($vinRules.Count -ne 1 -or $vinRules[0] -cnotmatch '^(\*|TSR5-[1-9A-Z][0-9A-Z]{0,23})$' -or
+        $macRules.Count -gt 1 -or $hashed.Count -ne 0) { Stop-Policy 'Invalid TSR-5 OTA destination' }
+    if ($macRules.Count -eq 0) { $macRules = @('*') }
+  }
+} elseif ($hashed.Count -gt 0) { Stop-Policy 'MAC digests are for TSR-5 recovery only' }
+if (-not $isTsr -and $Mode -eq "update" -and
     [string]$source.target -eq "sterownik" -and
     (Test-VinUsesAdvancedSelectors -Rules $vinRules) -and
     -not (Test-FirmwareVersionAtLeast `
@@ -531,7 +545,12 @@ try {
       Stop-Policy "Source KFW2 signature is invalid"
     }
 
-    if ($kfw.Header.Contains('hardware')) {
+    if ($isTsr) {
+      if ($kfw.Header['product'] -cne 'TSR-5' -or $kfw.Header['target'] -cne 'sterownik' -or
+          $kfw.Header['version'] -cne $source.version -or
+          ($usb -and $kfw.Header['payload_enc'] -cne 'aes-ctr') -or
+          (-not $usb -and $kfw.Header.Contains('payload_enc'))) { Stop-Policy 'TSR-5 source does not match signed header' }
+    } elseif ($kfw.Header.Contains('hardware')) {
       if ($source.target -ne 'sterownik' -or $kfw.Header['board_revision'].Length -eq 0) { Stop-Policy 'Invalid modern hardware profile' }
       if ($UnitSerials.Length -eq 0 -or $ProductionDates.Length -eq 0 -or $UnitSerials.Length -gt 160 -or $ProductionDates.Length -gt 160 -or $UnitSerials -match '[\r\n|/=]' -or $ProductionDates -match '[\r\n|/=]') { Stop-Policy 'Invalid unit policy selectors' }
       Assert-VinRolloutSyntax -Rule "s3/n16r8/$UnitSerials/$ProductionDates"
@@ -565,7 +584,7 @@ if ($newSignature.Length -ne 64) {
 }
 
 $sameFirmware = @($manifest.packages | Where-Object {
-    $_.target -eq $source.target -and $_.version -eq $source.version
+    $_.compat.product -eq $source.compat.product -and $_.target -eq $source.target -and $_.version -eq $source.version
   })
 $revisionValues = @($sameFirmware | ForEach-Object {
     if ($_.PSObject.Properties.Name -contains "policyRevision") {
@@ -579,6 +598,7 @@ $safeTarget = $source.target -replace '[^A-Za-z0-9_-]', '_'
 $safeVersion = $source.version -replace '[^A-Za-z0-9_.-]', '_'
 $fileName = "${safeTarget}_${safeVersion}_${Mode}_p${policyRevision}.kfw"
 $relativeOutDir = "firmware/$safeTarget/$safeVersion/policy-$policyRevision"
+if ($isTsr) { $relativeOutDir = "firmware/tsr5/$safeTarget/$safeVersion/policy-$policyRevision" }
 $relativeOutPath = "$relativeOutDir/$fileName"
 $outPath = Join-Path $repoPath ($relativeOutPath -replace '/', '\')
 if (Test-Path -LiteralPath $outPath) {
@@ -592,7 +612,8 @@ $newBytes = New-Object byte[] ($headerBytes.Length + $kfw.Payload.Length)
 [Array]::Copy($headerBytes, 0, $newBytes, 0, $headerBytes.Length)
 [Array]::Copy($kfw.Payload, 0, $newBytes, $headerBytes.Length, $kfw.Payload.Length)
 $newSha256 = Get-Sha256Hex -Bytes $newBytes
-$packageId = "srp1-$safeTarget-$safeVersion-$Mode-p$policyRevision"
+$productPrefix = if ($isTsr) { "tsr5" } else { "srp1" }
+$packageId = "$productPrefix-$safeTarget-$safeVersion-$Mode-p$policyRevision"
 $publishedAt = (Get-Date).ToUniversalTime().ToString("yyyy-MM-dd")
 $generatedAt = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
 $url = "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/$relativeOutPath"

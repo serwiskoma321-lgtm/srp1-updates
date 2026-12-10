@@ -1,8 +1,36 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-10T06:55:20Z",
+  "generatedAt": "2026-12-10T07:00:37Z",
   "packages": [
+    {
+      "id": "tsr5-sterownik-1.7.1.3-usb-test",
+      "target": "sterownik",
+      "version": "1.7.1.3",
+      "publishedAt": "2026-12-10",
+      "fileName": "ster-usb.kfw",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/tsr5/sterownik/1.7.1.3/ster-usb.kfw",
+      "size": 1228605,
+      "sha256": "34a894fe1809b024a5601b94eb1833221f11973a377264db3fa313b724cc0d1b",
+      "notes": "Test awaryjnego USB TSR-5. KOMA Serwis od 1.6.36. Zmiana numeru wersji, bez zmian funkcji.",
+      "emergencyUsb": true,
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 1
+      },
+      "compat": {
+        "product": "TSR-5",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "SHA256:37FD13B6BE2AD1197725ADE6EABCC3DCE083B6ED2A9DCAEA74DA852D70E66910"
+        ]
+      }
+    },
     {
       "id": "tsr5-sterownik-1.7.2-ota-test",
       "target": "sterownik",
