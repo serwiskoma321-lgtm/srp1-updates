@@ -499,7 +499,12 @@ if ($isTsr) {
         $macRules.Count -gt 1 -or $hashed.Count -ne 0) { Stop-Policy 'Invalid TSR-5 OTA destination' }
     if ($macRules.Count -eq 0) { $macRules = @('*') }
   }
-} elseif ($hashed.Count -gt 0) { Stop-Policy 'MAC digests are for TSR-5 recovery only' }
+} elseif ($hashed.Count -gt 0) {
+  if ($source.compat.product -cne 'SRP-1' -or $hashed.Count -ne $macRules.Count) {
+    Stop-Policy 'SRP-1 requires a uniform MAC rule format'
+  }
+  if ($Mode -eq 'update' -and $hashed.Count -gt 16) { Stop-Policy 'SRP-1 OTA supports up to 16 MAC digests' }
+}
 if (-not $isTsr -and $Mode -eq "update" -and
     [string]$source.target -eq "sterownik" -and
     (Test-VinUsesAdvancedSelectors -Rules $vinRules) -and
@@ -560,6 +565,13 @@ try {
       if ($Mode -eq 'emergency') { $UnitSerials = '*'; $ProductionDates = '*' }
       $kfw.Header['unit_serials'] = $UnitSerials
       $kfw.Header['production_dates'] = $ProductionDates
+    } elseif ($Mode -eq "update" -and $kfw.Header['vin'] -ceq '*') {
+      # Older MAC-only service packages have no editable hardware profile.
+      if ($kfw.Header['product'] -cne 'SRP-1' -or $kfw.Header['target'] -cne $source.target -or
+          $kfw.Header['version'] -cne $source.version -or $kfw.Header['mac'] -in @('', '*') -or
+          $vinRules.Count -ne 1 -or $vinRules[0] -cne '*' -or $hashed.Count -eq 0) {
+        Stop-Policy 'MAC-only OTA must keep its VIN rule and at least one MAC digest'
+      }
     } elseif ($Mode -eq "update") {
       Assert-VinRolloutOnlyChange `
         -SourceRules $kfw.Header["vin"] `
@@ -608,6 +620,12 @@ if (Test-Path -LiteralPath $outPath) {
 $headerBytes = [Text.Encoding]::ASCII.GetBytes(
   "$newSignedText`nsignature=$(Convert-BytesToHex -Bytes $newSignature)`n`n"
 )
+if (!$isTsr -and $Mode -eq 'update' -and $hashed.Count -gt 0) {
+  if ($headerBytes.Length -gt 2048) { Stop-Policy 'SRP-1 OTA header exceeds 2048 bytes' }
+  foreach ($line in ($newSignedText -split "`n")) {
+    if (!$line.StartsWith('mac=') -and $line.Length -gt 192) { Stop-Policy 'SRP-1 OTA header line exceeds 192 bytes' }
+  }
+}
 $newBytes = New-Object byte[] ($headerBytes.Length + $kfw.Payload.Length)
 [Array]::Copy($headerBytes, 0, $newBytes, 0, $headerBytes.Length)
 [Array]::Copy($kfw.Payload, 0, $newBytes, $headerBytes.Length, $kfw.Payload.Length)
