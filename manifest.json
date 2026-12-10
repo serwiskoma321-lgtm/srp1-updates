@@ -1,8 +1,35 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-01T09:38:58.374379+00:00",
+  "generatedAt": "2026-12-10T06:55:20Z",
   "packages": [
+    {
+      "id": "tsr5-sterownik-1.7.2-ota-test",
+      "target": "sterownik",
+      "version": "1.7.2",
+      "publishedAt": "2026-12-10",
+      "fileName": "ster.kfw",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/tsr5/sterownik/1.7.2/ster.kfw",
+      "size": 1228383,
+      "sha256": "fe796b6d3d9faf1677790d686adf3726212606971f0afd5bf4061f0b6e23a64d",
+      "notes": "Wersja testowa OTA dla TSR-5. Zmiana numeru z 1.7.1 na 1.7.2 w celu sprawdzenia pobierania, instalacji i ponownego uruchomienia.",
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 1
+      },
+      "compat": {
+        "product": "TSR-5",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "*"
+        ]
+      }
+    },
     {
       "id": "srp1-sterownik-2.6.18-serwis-srp1",
       "target": "sterownik",
