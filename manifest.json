@@ -1,8 +1,42 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-11T06:30:31Z",
+  "generatedAt": "2026-12-11T06:41:20Z",
   "packages": [
+    {
+      "id": "tsr5-sterownik-1.7.1.3-emergency-p2",
+      "target": "sterownik",
+      "version": "1.7.1.3",
+      "publishedAt": "2026-12-11",
+      "fileName": "sterownik_1.7.1.3_emergency_p2.kfw",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/tsr5/sterownik/1.7.1.3/policy-2/sterownik_1.7.1.3_emergency_p2.kfw",
+      "size": 1228605,
+      "sha256": "319775460d8b1a5e2ea33768dbdd20f8ff05029460d1c0b56a365b3ba4e19e55",
+      "notes": "Test awaryjnego USB TSR-5. KOMA Serwis od 1.6.36. Zmiana numeru wersji, bez zmian funkcji.",
+      "emergencyUsb": true,
+      "status": "active",
+      "policyRevision": 2.0,
+      "sourcePackageId": "tsr5-sterownik-1.7.1.3-usb-test",
+      "policyRequestId": "app-1796971247928815-71959aea-tsr5-sterownik-1.7.1.3-usb-test",
+      "createdBy": "serwiskoma321-lgtm",
+      "policyAuditNote": "",
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 1
+      },
+      "compat": {
+        "product": "TSR-5",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "SHA256:6FC408B6C9415BF08488A604D4B55349D7FFA772F105F4A7EFCD8CE7F154A10D"
+        ]
+      }
+    },
     {
       "id": "tsr5-sterownik-1.7.4-bridge",
       "target": "sterownik",
@@ -93,7 +127,9 @@
         "mac": [
           "SHA256:37FD13B6BE2AD1197725ADE6EABCC3DCE083B6ED2A9DCAEA74DA852D70E66910"
         ]
-      }
+      },
+      "status": "disabled",
+      "supersededBy": "tsr5-sterownik-1.7.1.3-emergency-p2"
     },
     {
       "id": "srp1-sterownik-2.6.18-serwis-srp1",
