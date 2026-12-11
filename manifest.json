@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-11T10:20:37Z",
+  "generatedAt": "2026-12-11T10:21:23Z",
   "packages": [
     {
       "id": "tsr5-sterownik-1.7.5-update-p2",
@@ -65,36 +65,6 @@
           "30:30:F9:03:97:94"
         ]
       }
-    },
-    {
-      "id": "tsr5-sterownik-1.7.5-slots",
-      "target": "sterownik",
-      "version": "1.7.5",
-      "fileName": "sterownik_1.7.5.kfw",
-      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/tsr5/sterownik/1.7.5/sterownik_1.7.5.kfw",
-      "size": 1235791,
-      "sha256": "4aa57193a6bfcb032e2209e1e2274484d7b328375eca1cd6434807d271697c98",
-      "notes": "TSR-5. Podgląd aktywnej, startowej i zapasowej partycji oraz przełączanie firmware przez Bluetooth.",
-      "api": {
-        "app": 1,
-        "sterConsole": 1,
-        "sterMeasure": 1,
-        "otaPackage": 1
-      },
-      "compat": {
-        "product": "TSR-5",
-        "target": "sterownik",
-        "vin": [
-          "*"
-        ],
-        "mac": [
-          "*"
-        ]
-      },
-      "emergencyUsb": false,
-      "status": "active",
-      "policyRevision": 1,
-      "publishedAt": "2026-12-11"
     },
     {
       "id": "srp1-sterownik-2.6.18-serwis-srp1",
@@ -1256,6 +1226,17 @@
     }
   ],
   "audit": [
+    {
+      "action": "delete-package",
+      "packageId": "tsr5-sterownik-1.7.5-slots",
+      "version": "1.7.5",
+      "target": "sterownik",
+      "requestId": "app-1796984467993183-6426ec-tsr5-sterownik-1.7.5-slots",
+      "actor": "serwiskoma321-lgtm",
+      "note": "",
+      "timestamp": "2026-12-11T10:21:23Z",
+      "fileDeleted": true
+    },
     {
       "action": "delete-packages",
       "packageIds": [
