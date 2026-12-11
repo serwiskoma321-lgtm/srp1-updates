@@ -1,8 +1,38 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-10T11:32:57Z",
+  "generatedAt": "2026-12-11T06:30:31Z",
   "packages": [
+    {
+      "id": "tsr5-sterownik-1.7.4-bridge",
+      "target": "sterownik",
+      "version": "1.7.4",
+      "fileName": "sterownik_1.7.4_przejsciowa.kfw",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/tsr5/sterownik/1.7.4/sterownik_1.7.4_przejsciowa.kfw",
+      "size": 1231599,
+      "sha256": "db4e471d2d4a1678e67b42a5d35e8119de13f30a4ca3be4048215f802e474278",
+      "notes": "TSR-5. Aktualizacja przejściowa umożliwiająca stosowanie grup VIN oraz MAC.",
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 1
+      },
+      "compat": {
+        "product": "TSR-5",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "*"
+        ]
+      },
+      "emergencyUsb": false,
+      "status": "active",
+      "policyRevision": 1,
+      "publishedAt": "2026-12-11"
+    },
     {
       "id": "tsr5-sterownik-1.7.2-update-p3",
       "target": "sterownik",

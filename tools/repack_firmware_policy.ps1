@@ -495,8 +495,23 @@ if ($isTsr) {
   if ($usb) {
     if ($hashed.Count -ne $macRules.Count) { Stop-Policy 'TSR-5 recovery requires MAC digests' }
   } else {
-    if ($vinRules.Count -ne 1 -or $vinRules[0] -cnotmatch '^(\*|TSR5-[1-9A-Z][0-9A-Z]{0,23})$' -or
-        $macRules.Count -gt 1 -or $hashed.Count -ne 0) { Stop-Policy 'Invalid TSR-5 OTA destination' }
+    if ($vinRules.Count -ne 1 -or $macRules.Count -gt 16 -or
+        ($hashed.Count -ne $macRules.Count -and ($hashed.Count -gt 0 -or $macRules.Count -gt 1))) {
+      Stop-Policy 'Invalid TSR-5 OTA destination'
+    }
+    if ($vinRules[0] -cne '*') {
+      if (!$vinRules[0].StartsWith('TSR5-')) { Stop-Policy 'Invalid TSR-5 VIN prefix' }
+      $allow = $false
+      foreach ($item in $vinRules[0].Substring(5).Split(';')) {
+        if ($item -cnotmatch '^!?([1-9A-Z][0-9A-Z]{0,23}|[0-9]{1,9}-[0-9]{1,9})$') {
+          Stop-Policy 'Invalid TSR-5 serial selector'
+        }
+        $bounds = $item.TrimStart('!').Split('-')
+        if ($bounds.Count -eq 2 -and [int]$bounds[0] -gt [int]$bounds[1]) { Stop-Policy 'Invalid TSR-5 serial range' }
+        if (!$item.StartsWith('!')) { $allow = $true }
+      }
+      if (!$allow) { Stop-Policy 'At least one inclusive TSR-5 serial selector is required' }
+    }
     if ($macRules.Count -eq 0) { $macRules = @('*') }
   }
 } elseif ($hashed.Count -gt 0) {
