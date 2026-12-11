@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-11T08:23:20Z",
+  "generatedAt": "2026-12-11T08:31:45Z",
   "packages": [
+    {
+      "id": "srp1-sterownik-2.6.19-mac-bridge",
+      "target": "sterownik",
+      "version": "2.6.19",
+      "publishedAt": "2026-12-11",
+      "fileName": "cal_sterownik_2.6.19.kfw",
+      "size": 1569622,
+      "sha256": "1e94e745c8d40cdefba2f9bc403cbcabc6b6bf7d9b88b4293bc3bbf98a1bdcb9",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.6.19/cal_sterownik_2.6.19.kfw",
+      "notes": "Przejściowa aktualizacja sterownika SRP-1. Po instalacji obsługuje paczki OTA z listą do 16 skrótów MAC oraz starsze paczki z pełnymi adresami. Konsolka i moduł pomiarowy nie wymagają aktualizacji.",
+      "status": "active",
+      "emergencyUsb": false,
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 2
+      },
+      "compat": {
+        "product": "SRP-1",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "30:30:F9:03:97:94"
+        ]
+      }
+    },
     {
       "id": "tsr5-sterownik-1.7.5-slots",
       "target": "sterownik",
