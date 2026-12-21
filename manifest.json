@@ -1,8 +1,66 @@
 {
   "schema": 1,
   "product": "SRP-1",
-  "generatedAt": "2026-12-11T10:21:23Z",
+  "generatedAt": "2026-12-21T10:06:46Z",
   "packages": [
+    {
+      "id": "srp1-sterownik-2.7.0-nt18b07",
+      "target": "sterownik",
+      "version": "2.7.0",
+      "publishedAt": "2026-12-21",
+      "fileName": "cal_sterownik_2.7.0.kfw",
+      "size": 1598325,
+      "sha256": "02216568a55ef0b932c67fca2d894c40e3f490e7cd4c0e789ac08a9450f98337",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/sterownik/2.7.0/cal_sterownik_2.7.0.kfw",
+      "notes": "Sterownik SRP-1. Opcjonalny pomiar 7 temperatur NT18B07 przez UART0 (RX GPIO39, TX GPIO40, EN GPIO42), profile, zapis SD i cykle grzałki. Najpierw zaktualizuj KOMA do 1.7.0 i konsolkę do 2.7.0. Wersja do prób stanowiskowych.",
+      "status": "active",
+      "emergencyUsb": false,
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 2
+      },
+      "compat": {
+        "product": "SRP-1",
+        "target": "sterownik",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "*"
+        ]
+      }
+    },
+    {
+      "id": "srp1-konsolka-2.7.0-nt18b07",
+      "target": "konsolka",
+      "version": "2.7.0",
+      "publishedAt": "2026-12-21",
+      "fileName": "cal_konsolka_2.7.0.kfw",
+      "size": 437827,
+      "sha256": "ad80f7d5e48717225b0fb460bd735731b9f5ddc00e008fe183d93ebafe432f0f",
+      "url": "https://raw.githubusercontent.com/serwiskoma321-lgtm/srp1-updates/main/firmware/konsolka/2.7.0/cal_konsolka_2.7.0.kfw",
+      "notes": "Konsolka SRP-1. Wyświetlanie temperatur i pełnych cykli grzałki na LED. Zaktualizuj przed sterownikiem 2.7.0. Wersja do prób stanowiskowych.",
+      "status": "active",
+      "emergencyUsb": false,
+      "api": {
+        "app": 1,
+        "sterConsole": 1,
+        "sterMeasure": 1,
+        "otaPackage": 2
+      },
+      "compat": {
+        "product": "SRP-1",
+        "target": "konsolka",
+        "vin": [
+          "*"
+        ],
+        "mac": [
+          "*"
+        ]
+      }
+    },
     {
       "id": "tsr5-sterownik-1.7.5-update-p2",
       "target": "sterownik",
